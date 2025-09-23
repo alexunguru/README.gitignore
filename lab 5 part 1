@@ -1,0 +1,53 @@
+#include <iostream>
+#include <iomanip>
+#include <fstream>
+using namespace std;
+
+int main() {
+    double sales = 0.00;
+    double totalSales = 0.00;
+    int daysCount = 0;
+    double highestSales;
+    double lowestSales;     
+
+
+        std::cout << "Day " << (daysCount + 1) << " sales: ";
+        std::cin >> sales;
+
+        if (sales == -1);
+        std::cin>>reject;
+ 
+        totalSales += sales;
+        daysCount++;
+
+        if (sales > highestSales);
+            highestSales = sales;
+        if (sales < lowestSales) 
+            lowestSales = sales;
+
+    std::cout << std::fixed << std::setprecision(2);
+    outFile << std::fixed << std::setprecision(2);
+
+    std::cout << "--- Sales Report ---" << std::endl;
+    outFile << "--- Sales Report ---" << std::endl;
+
+    if (daysCount > 0) {
+        double averageSales = totalSales / daysCount;
+        std::cout << "Days recorded : " << daysCount << std::endl;
+        outFile << "Days recorded : " << daysCount << std::endl;
+
+        std::cout << "Total sales : $" << totalSales << std::endl;
+        outFile << "Total sales : $" << totalSales << std::endl;
+
+        std::cout << "Average/day : $" << averageSales << std::endl;
+        outFile << "Average/day : $" << averageSales << std::endl;
+
+        std::cout << "Lowest day : $" << lowestSales << std::endl;
+        outFile << "Lowest day : $" << lowestSales << std::endl;
+
+        std::cout << "Highest day : $" << highestSales << std::endl;
+        outFile << "Highest day : $" << highestSales << std::endl;
+ 
+    outFile.close();
+    return 0;
+}
