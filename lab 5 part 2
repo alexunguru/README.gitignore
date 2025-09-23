@@ -1,0 +1,25 @@
+UPPER_BOUND = 12
+
+def generate_multiplication_table():
+    """Generates and prints a multiplication table, and writes it to a file."""
+    try:
+        with open("table.txt", "w") as file:
+            should_break_outer = False
+            for a in range(1, UPPER_BOUND + 1):
+                if should_break_outer:
+                    break
+
+                for b in range(1, UPPER_BOUND + 1):
+                    product = a * b
+
+                    # Check for product exceeding 90 and set the flag to break outer loop
+                    if product > 90:
+                        should_break_outer = True
+                        break  # Break out of the inner loop
+
+                    # Skip products divisible by 5 or 7
+                    if product 5 == 0 or product 7 == 0:
+                        continue  # Skip to the next iteration of the inner loop
+
+if __name__ == "__main__":
+    generate_multiplication_table()
